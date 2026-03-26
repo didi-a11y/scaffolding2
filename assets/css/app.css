@@ -1,0 +1,321 @@
+/* Layout + page styles for the static Vue2 version */
+
+.container {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+}
+
+.menu-bar-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 1020;
+    width: 200px;
+    transition: width 0.2s;
+    display: flex;
+    flex-direction: column;
+    background: #222;
+}
+.menu-bar-container.collapse {
+    width: 65px;
+}
+.menu-bar-container .logo {
+    height: 60px;
+    line-height: 60px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu-bar-container .logo div {
+    font-size: 25px;
+    color: white;
+    text-align: center;
+}
+.menu-bar-container .menu-scrollbar {
+    flex: 1;
+    overflow: hidden;
+}
+.menu-bar-container .nav-menu {
+    flex: 1;
+    border-right: none;
+    background: transparent;
+}
+.menu-bar-container .nav-menu .el-menu {
+    background: transparent;
+}
+
+.submenu .el-submenu__title {
+    height: 42px;
+    line-height: 42px;
+}
+
+.menuitem {
+    font-size: 13px;
+    height: 32px;
+    line-height: 32px;
+}
+
+.headbar {
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 0;
+    right: 0;
+    z-index: 1030;
+    height: 60px;
+    line-height: 60px;
+    border-color: rgba(180, 190, 190, 0.8);
+    border-left-width: 1px;
+    border-left-style: solid;
+}
+
+.square-icon {
+    margin: 0 20px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.square-icon:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.headbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 20px;
+    gap: 8px;
+}
+
+.user-info {
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.position-left {
+    left: 200px;
+}
+.position-collapse-left {
+    left: 65px;
+}
+
+.main-container {
+    padding: 0 5px 5px;
+    position: absolute;
+    top: 60px;
+    left: 1px;
+    right: 1px;
+    bottom: 0px;
+}
+
+.main-container .main-tabs {
+    position: fixed;
+    top: 60px;
+    right: 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding: 0 20px;
+    background: #fff;
+    z-index: 1010;
+}
+
+.main-container .main-tabs .el-tabs {
+    max-width: 80%;
+}
+
+.main-container .main-tabs .el-tabs__header {
+    padding: 0 10px;
+    margin: 0;
+}
+
+.main-container .main-content {
+    position: absolute;
+    top: 45px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    padding: 5px;
+    overflow-y: auto;
+}
+
+.hamburger {
+    display: inline-block;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+    transform: rotate(90deg);
+    transition: 0.38s;
+    transform-origin: 50% 50%;
+}
+.hamburger.is-active {
+    transform: rotate(0deg);
+}
+
+/* Login page */
+.login-page {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background: url('https://sdk.fjelwkd.xyz/themes/admin_simpleboot3/public/assets/images/login/qjimg.gif') center/cover
+        no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 10%;
+}
+.login-card {
+    width: 400px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    padding: 48px 40px 36px;
+    margin-left: auto;
+}
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 36px;
+}
+.card-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 0;
+}
+.login-btn {
+    width: 100%;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+.demo-hint {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 12px;
+    padding-top: 16px;
+    border-top: 1px solid #f0f0f0;
+}
+.demo-link {
+    font-size: 12px;
+    color: #909399;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.demo-link:hover {
+    color: #409eff;
+}
+
+@media (max-width: 768px) {
+    .login-page {
+        padding: 20px;
+        justify-content: center;
+    }
+    .login-card {
+        width: 100%;
+        max-width: 400px;
+        margin-left: 0;
+        padding: 36px 24px 28px;
+    }
+}
+
+/* Not found */
+.not-found {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f7fa;
+}
+.not-found .content {
+    text-align: center;
+}
+.error-code {
+    font-size: 120px;
+    font-weight: 700;
+    color: #dcdfe6;
+    line-height: 1;
+    margin-bottom: 16px;
+}
+.error-text {
+    font-size: 18px;
+    color: #909399;
+    margin-bottom: 32px;
+}
+
+/* Dashboard */
+.chart-title {
+    text-align: left;
+    padding: 10px 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #303133;
+    display: flex;
+    align-items: center;
+}
+.chart-sub-title {
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #303133;
+}
+
+.box-card .el-card__body {
+    text-align: left;
+}
+
+/* Menu management row styles */
+.leaf-node-row .cell {
+    padding-left: 20px;
+}
+.leaf-node-row {
+    color: #666;
+    font-size: 13px;
+    height: 40px;
+}
+.parent-node-row {
+    height: 50px;
+    font-weight: 500;
+}
+
+/* Role menu container */
+.role-menu-container {
+    margin-left: 10px;
+    width: 60%;
+}
+.role-menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.role-menu-header-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.custom-tree-node {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    padding-right: 8px;
+}
+
